@@ -1,0 +1,6 @@
+analyzer:
+  exclude:
+    - assets/lesson_sources/**
+    - build/**
+    - android/**
+    - ios/**

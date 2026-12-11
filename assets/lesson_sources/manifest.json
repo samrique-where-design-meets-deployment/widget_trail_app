@@ -1,0 +1,502 @@
+{
+    "alert_dialog":  [
+                         {
+                             "asset":  "assets/lesson_sources/alert_dialog__main.dart",
+                             "source":  "alert_dialog/lib/main.dart"
+                         }
+                     ],
+    "animated_container":  [
+                               {
+                                   "asset":  "assets/lesson_sources/animated_container__main.dart",
+                                   "source":  "animated_container/lib/main.dart"
+                               }
+                           ],
+    "animated_list":  [
+                          {
+                              "asset":  "assets/lesson_sources/animated_list__main.dart",
+                              "source":  "animated_list/lib/main.dart"
+                          }
+                      ],
+    "animated_progress_circle":  [
+                                     {
+                                         "asset":  "assets/lesson_sources/animated_progress_circle__main.dart",
+                                         "source":  "animated_progress_circle/lib/main.dart"
+                                     }
+                                 ],
+    "animated_text":  [
+                          {
+                              "asset":  "assets/lesson_sources/animated_text__main.dart",
+                              "source":  "animated_text/lib/main.dart"
+                          }
+                      ],
+    "box_decoration":  [
+                           {
+                               "asset":  "assets/lesson_sources/box_decoration__main.dart",
+                               "source":  "box_decoration/lib/main.dart"
+                           }
+                       ],
+    "buttons":  [
+                    {
+                        "asset":  "assets/lesson_sources/buttons__main.dart",
+                        "source":  "buttons/lib/main.dart"
+                    }
+                ],
+    "button_enablement":  [
+                              {
+                                  "asset":  "assets/lesson_sources/button_enablement__main.dart",
+                                  "source":  "button_enablement/lib/main.dart"
+                              }
+                          ],
+    "cards":  [
+                  {
+                      "asset":  "assets/lesson_sources/cards__main.dart",
+                      "source":  "cards/lib/main.dart"
+                  }
+              ],
+    "column_expanded":  [
+                            {
+                                "asset":  "assets/lesson_sources/column_expanded__main.dart",
+                                "source":  "column_expanded/lib/main.dart"
+                            }
+                        ],
+    "column_spaced_evenly":  [
+                                 {
+                                     "asset":  "assets/lesson_sources/column_spaced_evenly__main.dart",
+                                     "source":  "column_spaced_evenly/lib/main.dart"
+                                 }
+                             ],
+    "constrained_box":  [
+                            {
+                                "asset":  "assets/lesson_sources/constrained_box__main.dart",
+                                "source":  "constrained_box/lib/main.dart"
+                            }
+                        ],
+    "container":  [
+                      {
+                          "asset":  "assets/lesson_sources/container__main.dart",
+                          "source":  "container/lib/main.dart"
+                      }
+                  ],
+    "custom_dialog_gridview_settings":  [
+                                            {
+                                                "asset":  "assets/lesson_sources/custom_dialog_gridview_settings__main.dart",
+                                                "source":  "custom_dialog_gridview_settings/lib/main.dart"
+                                            }
+                                        ],
+    "debugging":  [
+                      {
+                          "asset":  "assets/lesson_sources/debugging__main.dart",
+                          "source":  "debugging/lib/main.dart"
+                      }
+                  ],
+    "deserialize_manually":  [
+                                 {
+                                     "asset":  "assets/lesson_sources/deserialize_manually__main.dart",
+                                     "source":  "deserialize_manually/lib/main.dart"
+                                 }
+                             ],
+    "deserialize_with_generated_code":  [
+                                            {
+                                                "asset":  "assets/lesson_sources/deserialize_with_generated_code__main.dart",
+                                                "source":  "deserialize_with_generated_code/lib/main.dart"
+                                            },
+                                            {
+                                                "asset":  "assets/lesson_sources/deserialize_with_generated_code__main.g.dart",
+                                                "source":  "deserialize_with_generated_code/lib/main.g.dart"
+                                            }
+                                        ],
+    "dismissable":  [
+                        {
+                            "asset":  "assets/lesson_sources/dismissable__main.dart",
+                            "source":  "dismissable/lib/main.dart"
+                        }
+                    ],
+    "expanded":  [
+                     {
+                         "asset":  "assets/lesson_sources/expanded__main.dart",
+                         "source":  "expanded/lib/main.dart"
+                     }
+                 ],
+    "expansion_panel":  [
+                            {
+                                "asset":  "assets/lesson_sources/expansion_panel__main.dart",
+                                "source":  "expansion_panel/lib/main.dart"
+                            }
+                        ],
+    "fade_in_image":  [
+                          {
+                              "asset":  "assets/lesson_sources/fade_in_image__main.dart",
+                              "source":  "fade_in_image/lib/main.dart"
+                          }
+                      ],
+    "first_stateful":  [
+                           {
+                               "asset":  "assets/lesson_sources/first_stateful__main.dart",
+                               "source":  "first_stateful/lib/main.dart"
+                           }
+                       ],
+    "first_stateless":  [
+                            {
+                                "asset":  "assets/lesson_sources/first_stateless__main.dart",
+                                "source":  "first_stateless/lib/main.dart"
+                            }
+                        ],
+    "flex":  [
+                 {
+                     "asset":  "assets/lesson_sources/flex__main.dart",
+                     "source":  "flex/lib/main.dart"
+                 }
+             ],
+    "flexible":  [
+                     {
+                         "asset":  "assets/lesson_sources/flexible__main.dart",
+                         "source":  "flexible/lib/main.dart"
+                     }
+                 ],
+    "form_details":  [
+                         {
+                             "asset":  "assets/lesson_sources/form_details__main.dart",
+                             "source":  "form_details/lib/main.dart"
+                         }
+                     ],
+    "future_builder_app":  [
+                               {
+                                   "asset":  "assets/lesson_sources/future_builder_app__main.dart",
+                                   "source":  "future_builder_app/lib/main.dart"
+                               }
+                           ],
+    "gesture_app":  [
+                        {
+                            "asset":  "assets/lesson_sources/gesture_app__main.dart",
+                            "source":  "gesture_app/lib/main.dart"
+                        }
+                    ],
+    "global_key_shared_state":  [
+                                    {
+                                        "asset":  "assets/lesson_sources/global_key_shared_state__main.dart",
+                                        "source":  "global_key_shared_state/lib/main.dart"
+                                    }
+                                ],
+    "global_key_shared_widget":  [
+                                     {
+                                         "asset":  "assets/lesson_sources/global_key_shared_widget__main.dart",
+                                         "source":  "global_key_shared_widget/lib/main.dart"
+                                     }
+                                 ],
+    "gridview_app":  [
+                         {
+                             "asset":  "assets/lesson_sources/gridview_app__main.dart",
+                             "source":  "gridview_app/lib/main.dart"
+                         }
+                     ],
+    "horizontal_list":  [
+                            {
+                                "asset":  "assets/lesson_sources/horizontal_list__main.dart",
+                                "source":  "horizontal_list/lib/main.dart"
+                            }
+                        ],
+    "http_employees":  [
+                           {
+                               "asset":  "assets/lesson_sources/http_employees__main.dart",
+                               "source":  "http_employees/lib/main.dart"
+                           }
+                       ],
+    "icon":  [
+                 {
+                     "asset":  "assets/lesson_sources/icon__main.dart",
+                     "source":  "icon/lib/main.dart"
+                 }
+             ],
+    "inkwell":  [
+                    {
+                        "asset":  "assets/lesson_sources/inkwell__main.dart",
+                        "source":  "inkwell/lib/main.dart"
+                    }
+                ],
+    "input_decoration_themes":  [
+                                    {
+                                        "asset":  "assets/lesson_sources/input_decoration_themes__main.dart",
+                                        "source":  "input_decoration_themes/lib/main.dart"
+                                    }
+                                ],
+    "intl_dates_numbers":  [
+                               {
+                                   "asset":  "assets/lesson_sources/intl_dates_numbers__main.dart",
+                                   "source":  "intl_dates_numbers/lib/main.dart"
+                               }
+                           ],
+    "isolate_threading":  [
+                              {
+                                  "asset":  "assets/lesson_sources/isolate_threading__main.dart",
+                                  "source":  "isolate_threading/lib/main.dart"
+                              }
+                          ],
+    "listview_builder":  [
+                             {
+                                 "asset":  "assets/lesson_sources/listview_builder__main.dart",
+                                 "source":  "listview_builder/lib/main.dart"
+                             }
+                         ],
+    "loading_image":  [
+                          {
+                              "asset":  "assets/lesson_sources/loading_image__main.dart",
+                              "source":  "loading_image/lib/main.dart"
+                          }
+                      ],
+    "local_keys_cat_voting":  [
+                                  {
+                                      "asset":  "assets/lesson_sources/local_keys_cat_voting__main.dart",
+                                      "source":  "local_keys_cat_voting/lib/main.dart"
+                                  }
+                              ],
+    "mixins":  [
+                   {
+                       "asset":  "assets/lesson_sources/mixins__main.dart",
+                       "source":  "mixins/lib/main.dart"
+                   }
+               ],
+    "nested_builders":  [
+                            {
+                                "asset":  "assets/lesson_sources/nested_builders__main.dart",
+                                "source":  "nested_builders/lib/main.dart"
+                            }
+                        ],
+    "padding":  [
+                    {
+                        "asset":  "assets/lesson_sources/padding__main.dart",
+                        "source":  "padding/lib/main.dart"
+                    }
+                ],
+    "page_view_navigation":  [
+                                 {
+                                     "asset":  "assets/lesson_sources/page_view_navigation__main.dart",
+                                     "source":  "page_view_navigation/lib/main.dart"
+                                 }
+                             ],
+    "persistence_files":  [
+                              {
+                                  "asset":  "assets/lesson_sources/persistence_files__main.dart",
+                                  "source":  "persistence_files/lib/main.dart"
+                              }
+                          ],
+    "persistence_shared_preferences":  [
+                                           {
+                                               "asset":  "assets/lesson_sources/persistence_shared_preferences__main.dart",
+                                               "source":  "persistence_shared_preferences/lib/main.dart"
+                                           }
+                                       ],
+    "photo_viewer":  [
+                         {
+                             "asset":  "assets/lesson_sources/photo_viewer__main.dart",
+                             "source":  "photo_viewer/lib/main.dart"
+                         }
+                     ],
+    "popup_menu_button":  [
+                              {
+                                  "asset":  "assets/lesson_sources/popup_menu_button__main.dart",
+                                  "source":  "popup_menu_button/lib/main.dart"
+                              }
+                          ],
+    "positioned":  [
+                       {
+                           "asset":  "assets/lesson_sources/positioned__main.dart",
+                           "source":  "positioned/lib/main.dart"
+                       }
+                   ],
+    "responsive_ui":  [
+                          {
+                              "asset":  "assets/lesson_sources/responsive_ui__main.dart",
+                              "source":  "responsive_ui/lib/main.dart"
+                          }
+                      ],
+    "responsive_ui_layout_builder":  [
+                                         {
+                                             "asset":  "assets/lesson_sources/responsive_ui_layout_builder__main.dart",
+                                             "source":  "responsive_ui_layout_builder/lib/main.dart"
+                                         }
+                                     ],
+    "routes_named":  [
+                         {
+                             "asset":  "assets/lesson_sources/routes_named__main.dart",
+                             "source":  "routes_named/lib/main.dart"
+                         }
+                     ],
+    "routes_named_with_parms":  [
+                                    {
+                                        "asset":  "assets/lesson_sources/routes_named_with_parms__main.dart",
+                                        "source":  "routes_named_with_parms/lib/main.dart"
+                                    }
+                                ],
+    "routes_simple":  [
+                          {
+                              "asset":  "assets/lesson_sources/routes_simple__main.dart",
+                              "source":  "routes_simple/lib/main.dart"
+                          }
+                      ],
+    "row_main_axis_alignment":  [
+                                    {
+                                        "asset":  "assets/lesson_sources/row_main_axis_alignment__main.dart",
+                                        "source":  "row_main_axis_alignment/lib/main.dart"
+                                    }
+                                ],
+    "row_with_expanded":  [
+                              {
+                                  "asset":  "assets/lesson_sources/row_with_expanded__main.dart",
+                                  "source":  "row_with_expanded/lib/main.dart"
+                              }
+                          ],
+    "scaffold":  [
+                     {
+                         "asset":  "assets/lesson_sources/scaffold__main.dart",
+                         "source":  "scaffold/lib/main.dart"
+                     }
+                 ],
+    "serialize_manually":  [
+                               {
+                                   "asset":  "assets/lesson_sources/serialize_manually__main.dart",
+                                   "source":  "serialize_manually/lib/main.dart"
+                               }
+                           ],
+    "serialize_with_generated_code":  [
+                                          {
+                                              "asset":  "assets/lesson_sources/serialize_with_generated_code__main.dart",
+                                              "source":  "serialize_with_generated_code/lib/main.dart"
+                                          },
+                                          {
+                                              "asset":  "assets/lesson_sources/serialize_with_generated_code__main.g.dart",
+                                              "source":  "serialize_with_generated_code/lib/main.g.dart"
+                                          }
+                                      ],
+    "settings":  [
+                     {
+                         "asset":  "assets/lesson_sources/settings__main.dart",
+                         "source":  "settings/lib/main.dart"
+                     }
+                 ],
+    "show_modal_bottom_sheet":  [
+                                    {
+                                        "asset":  "assets/lesson_sources/show_modal_bottom_sheet__main.dart",
+                                        "source":  "show_modal_bottom_sheet/lib/main.dart"
+                                    }
+                                ],
+    "simple_dialog":  [
+                          {
+                              "asset":  "assets/lesson_sources/simple_dialog__main.dart",
+                              "source":  "simple_dialog/lib/main.dart"
+                          }
+                      ],
+    "single_child_scroll_view":  [
+                                     {
+                                         "asset":  "assets/lesson_sources/single_child_scroll_view__main.dart",
+                                         "source":  "single_child_scroll_view/lib/main.dart"
+                                     }
+                                 ],
+    "snackbar":  [
+                     {
+                         "asset":  "assets/lesson_sources/snackbar__main.dart",
+                         "source":  "snackbar/lib/main.dart"
+                     }
+                 ],
+    "spacer":  [
+                   {
+                       "asset":  "assets/lesson_sources/spacer__main.dart",
+                       "source":  "spacer/lib/main.dart"
+                   }
+               ],
+    "sqlite_vocabulary":  [
+                              {
+                                  "asset":  "assets/lesson_sources/sqlite_vocabulary__main.dart",
+                                  "source":  "sqlite_vocabulary/lib/main.dart"
+                              }
+                          ],
+    "stack_please_wait":  [
+                              {
+                                  "asset":  "assets/lesson_sources/stack_please_wait__main.dart",
+                                  "source":  "stack_please_wait/lib/main.dart"
+                              }
+                          ],
+    "stateful_widget_flowers":  [
+                                    {
+                                        "asset":  "assets/lesson_sources/stateful_widget_flowers__main.dart",
+                                        "source":  "stateful_widget_flowers/lib/main.dart"
+                                    }
+                                ],
+    "stateless_widget_rebuild":  [
+                                     {
+                                         "asset":  "assets/lesson_sources/stateless_widget_rebuild__main.dart",
+                                         "source":  "stateless_widget_rebuild/lib/main.dart"
+                                     }
+                                 ],
+    "state_and_ inherited_widget":  [
+                                        {
+                                            "asset":  "assets/lesson_sources/state_and__inherited_widget__main.dart",
+                                            "source":  "state_and_ inherited_widget/lib/main.dart"
+                                        }
+                                    ],
+    "state_and_block_with_streams":  [
+                                         {
+                                             "asset":  "assets/lesson_sources/state_and_block_with_streams__main.dart",
+                                             "source":  "state_and_block_with_streams/lib/main.dart"
+                                         }
+                                     ],
+    "state_and_inherited_widget_add":  [
+                                           {
+                                               "asset":  "assets/lesson_sources/state_and_inherited_widget_add__main.dart",
+                                               "source":  "state_and_inherited_widget_add/lib/main.dart"
+                                           }
+                                       ],
+    "state_and_scoped_model":  [
+                                   {
+                                       "asset":  "assets/lesson_sources/state_and_scoped_model__main.dart",
+                                       "source":  "state_and_scoped_model/lib/main.dart"
+                                   }
+                               ],
+    "state_and_stateful_widget":  [
+                                      {
+                                          "asset":  "assets/lesson_sources/state_and_stateful_widget__main.dart",
+                                          "source":  "state_and_stateful_widget/lib/main.dart"
+                                      }
+                                  ],
+    "table":  [
+                  {
+                      "asset":  "assets/lesson_sources/table__main.dart",
+                      "source":  "table/lib/main.dart"
+                  }
+              ],
+    "tabs_simple":  [
+                        {
+                            "asset":  "assets/lesson_sources/tabs_simple__main.dart",
+                            "source":  "tabs_simple/lib/main.dart"
+                        }
+                    ],
+    "text":  [
+                 {
+                     "asset":  "assets/lesson_sources/text__main.dart",
+                     "source":  "text/lib/main.dart"
+                 }
+             ],
+    "transform_rotate":  [
+                             {
+                                 "asset":  "assets/lesson_sources/transform_rotate__main.dart",
+                                 "source":  "transform_rotate/lib/main.dart"
+                             }
+                         ],
+    "yes_no":  [
+                   {
+                       "asset":  "assets/lesson_sources/yes_no__main.dart",
+                       "source":  "yes_no/lib/main.dart"
+                   }
+               ],
+    "guided-first-screen":  [
+                                {
+                                    "asset":  "assets/lesson_sources/first_stateless__main.dart",
+                                    "source":  "first_stateless/lib/main.dart"
+                                }
+                            ],
+    "guided-state-management":  [
+                                    {
+                                        "asset":  "assets/lesson_sources/guided-state-management__main.dart",
+                                        "source":  "default_project/lib/main.dart"
+                                    }
+                                ]
+}
